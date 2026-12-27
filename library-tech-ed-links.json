@@ -54,5 +54,13 @@
   {
     "text": "Docker",
     "link": "https://github.com/rajeshtezu/Library/blob/main/devops/docker/README.md"
+  },
+  {
+    "text": "HTTP in Depth",
+    "link": "https://rajeshtezu.github.io/overthewire/"
+  },
+  {
+    "text": "System Design",
+    "link": "https://rajeshtezu.github.io/system-design/"
   }
 ]
