@@ -62,5 +62,13 @@
   {
     "text": "System Design",
     "link": "https://rajeshtezu.github.io/system-design/"
+  },
+  {
+    "text": "Quantum Computing",
+    "link": "https://rajeshtezu.github.io/quantum-computer/"
+  },
+  {
+    "text": "Data Structures & Algorithms",
+    "link": "https://rajeshtezu.github.io/dsa/"
   }
 ]
